@@ -4,6 +4,7 @@ import ReactMarkdown from "react-markdown";
 import type { Components } from "react-markdown";
 import remarkGfm from "remark-gfm";
 import CodeBlock from "../components/CodeBlock";
+import ArticleShare from "../components/ArticleShare";
 import { blogPosts, getReadingTime, getTechnologyFromSlug, getTechnologySlug } from "../data/blog";
 
 function slugify(value: string) {
@@ -195,6 +196,7 @@ export default function TechnologyPage() {
                   {selectedPost.summary}
                 </p>
               )}
+              <ArticleShare title={selectedPost.title} summary={selectedPost.summary} />
             </header>
 
             <div className="prose dark:prose-invert max-w-none">

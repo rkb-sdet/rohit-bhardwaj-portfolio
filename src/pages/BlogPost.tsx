@@ -4,6 +4,7 @@ import type { Components } from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { Link, useParams } from "react-router-dom";
 import CodeBlock from "../components/CodeBlock";
+import ArticleShare from "../components/ArticleShare";
 import TableOfContents, { type TocItem } from "../components/TableOfContents";
 import { blogPosts, getCategorySlug, getRelatedPosts, getReadingTime } from "../data/blog";
 
@@ -154,6 +155,7 @@ export default function BlogPost() {
               </span>
             ))}
           </div>
+          <ArticleShare title={post.title} summary={post.summary} />
         </header>
 
         {/* Main Body & Sidebar Layout */}

@@ -513,11 +513,11 @@ export const contactData: ContactSection = {
     },
     {
       label: "LinkedIn",
-      url: "https://linkedin.com/in/rohit-bhardwaj/",
+      url: "https://www.linkedin.com/in/rkb-sdet/",
     },
     {
       label: "Email",
-      url: "mailto:contact@rohitbhardwaj.dev",
+      url: "rohitkrbhardwaj09@gmail.com",
     },
   ],
 };
